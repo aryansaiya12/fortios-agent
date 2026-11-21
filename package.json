@@ -1,0 +1,28 @@
+{
+  "name": "agentic_ai_firewall",
+  "version": "1.0.0",
+  "description": "Autonomous Fortinet Agent",
+  "main": "testAgent.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/anthropic": "^1.5.11",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.2.13",
+    "@langchain/google-genai": "^2.3.2",
+    "@langchain/openai": "^1.6.0",
+    "@langchain/textsplitters": "^1.0.2",
+    "axios": "^1.7.9",
+    "dotenv": "^16.6.1",
+    "hnswlib-node": "^3.0.0",
+    "langchain": "^1.5.14",
+    "okapibm25": "^1.4.1",
+    "pdf-parse": "^1.1.4",
+    "ssh2": "^1.17.0",
+    "zod": "^3.24.1"
+  }
+}
